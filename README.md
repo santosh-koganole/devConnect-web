@@ -5,3 +5,8 @@
 - Installed Tailwind css
 - Installed Daisy UI
 - Added Nav Bar component to the App.jsx
+- Seperated NavBar.jsx as component
+- Installed React Router DOM
+- Created BrowserRouter> Routes> Route > Route children in Body Component
+- Addred Outlet between NavBar and Footer
+- Created Footer

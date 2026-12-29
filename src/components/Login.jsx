@@ -1,10 +1,15 @@
 import { useState } from "react";
 import axios from "axios";
-import { BASE_URL } from "./utils/constants";
+import { BASE_URL } from "../utils/constants";
+import { useDispatch } from "react-redux";
+import { addUser } from "../utils/userSlice";
+import { useNavigate } from "react-router-dom";
 
 const Login = () => {
   const [emailId, setEmailId] = useState("dinesh@mycomany.com");
   const [password, setPassword] = useState("JustDoIt@2026");
+  const dispatch = useDispatch();
+  const navigate = useNavigate();
 
   const handleLogin = async () => {
     try {
@@ -16,6 +21,8 @@ const Login = () => {
         },
         { withCredentials: true },
       );
+      dispatch(addUser(res.data));
+      return navigate("/feed");
     } catch (err) {
       console.error(err);
     }

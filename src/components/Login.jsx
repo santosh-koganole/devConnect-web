@@ -6,7 +6,7 @@ import { addUser } from "../utils/userSlice";
 import { useNavigate } from "react-router-dom";
 
 const Login = () => {
-  const [emailId, setEmailId] = useState("dinesh@mycomany.com");
+  const [emailId, setEmailId] = useState("dinesh@mycompany.com");
   const [password, setPassword] = useState("JustDoIt@2026");
   const [error, setError] = useState("");
 

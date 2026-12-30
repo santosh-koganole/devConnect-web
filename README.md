@@ -32,3 +32,5 @@
 - build the user card on feed
 
 - Profile and Edit Profile Implemented
+
+- See all my connections

@@ -34,3 +34,5 @@
 - Profile and Edit Profile Implemented
 
 - See all my connections
+- New Page - See all my Conenction Requests
+- accpted/reject connection request

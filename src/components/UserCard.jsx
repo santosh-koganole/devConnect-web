@@ -19,7 +19,7 @@ const UserCard = ({ user, showActions = true }) => {
   };
   return (
     <div className="card bg-base-300 w-96 h-125 shadow-xl">
-      <figure className="w-full h-80 shrink-0">
+      <figure className="w-full h-72 shrink-0">
         <img
           src={photoUrl}
           alt="photo"
@@ -31,7 +31,16 @@ const UserCard = ({ user, showActions = true }) => {
           {firstName + " " + lastName}
         </h2>
         {age && gender && <p className="grow-0">{age + ", " + gender}</p>}
-        <p className="grow-0 line-clamp-3">{about}</p>
+        <p
+          className="grow-0 shrink-0 line-clamp-2 wrap-anywhere"
+          onMouseEnter={(e) => {
+            // Show the full text on hover only when it is actually cut off
+            const el = e.currentTarget;
+            el.title = el.scrollHeight > el.clientHeight ? about : "";
+          }}
+        >
+          {about}
+        </p>
         {showActions && (
           <div className="card-actions justify-center mt-auto">
             <button

@@ -38,3 +38,5 @@
 - accpted/reject connection request
 
 - Send/Ignore the user card from the feed
+
+- Signup form added

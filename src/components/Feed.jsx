@@ -25,12 +25,16 @@ const Feed = () => {
     getFeed();
   }, []);
 
+  if (!feed) return null;
+
+  if (feed.length === 0) {
+    return <h1 className="text-center my-10">No new users found!</h1>;
+  }
+
   return (
-    feed && (
-      <div className="flex justify-center my-10">
-        <UserCard user={feed[0]} />
-      </div>
-    )
+    <div className="flex justify-center my-10">
+      <UserCard user={feed[0]} />
+    </div>
   );
 };
 export default Feed;

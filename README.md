@@ -36,3 +36,5 @@
 - See all my connections
 - New Page - See all my Conenction Requests
 - accpted/reject connection request
+
+- Send/Ignore the user card from the feed

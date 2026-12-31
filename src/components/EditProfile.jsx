@@ -133,6 +133,7 @@ const EditProfile = ({ user }) => {
         </div>
         <UserCard
           user={{ firstName, lastName, photoUrl, age, gender, about }}
+          showActions={false}
         />
       </div>
       {showToast && (
